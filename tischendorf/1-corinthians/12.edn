@@ -1,0 +1,553 @@
+{:verses
+ {1
+  [["Περὶ" "nezve"]
+   ["δὲ" "asi"]
+   ["τῶν" "[zv.]]"]
+   ["πνευματικῶν," "zvemweya"]
+   ["ἀδελφοί," "mhikadzinye"]
+   ["οὐ" "kwete"]
+   ["θέλω" "ndinoda"]
+   ["ὑμᾶς" "amuri"]
+   ["ἀγνοεῖν." "kusaiziva"]],
+  2
+  [["οἴδατε" "moziva"]
+   ["ὅτι" "kuti"]
+   ["ὅτε" "panguva"]
+   ["ἔθνη" "madzimadzimwa"]
+   ["ἦτε" "maive"]
+   ["πρὸς" "kuna"]
+   ["τὰ" "[art.]"]
+   ["εἴδωλα" "zvifananidzo"]
+   ["τὰ" "[art.]"]
+   ["ἄφωνα" "zvisina izwi"]
+   ["ὡς" "sokuita"]
+   ["ἂν" "zvamusingazivi"]
+   ["ἤγεσθε" "maitsvagirwa"]
+   ["ἀπαγόμενοι." "michiyeso"]],
+  3
+  [["διὸ" "naizvozvo"]
+   ["γνωρίζω" "ndinokuzivisai"]
+   ["ὑμῖν" "amuri"]
+   ["ὅτι" "kuti"]
+   ["οὐδεὶς" "hakuna mumwe"]
+   ["ἐν" "muna"]
+   ["πνεύματι" "Mweya"]
+   ["θεοῦ" "waMwari"]
+   ["λαλῶν" "anotaura"]
+   ["λέγει," "anoti"]
+   ["ἀνάθεμα" "kuregedzwa"]
+   ["Ἰησοῦς," "Jesu"]
+   ["καὶ" "uye"]
+   ["οὐδεὶς" "hakuna mumwe"]
+   ["δύναται" "anokwanisa"]
+   ["εἰπεῖν," "kuti"]
+   ["κύριος" "Tenzi"]
+   ["Ἰησοῦς," "Jesu"]
+   ["εἰ" "kana"]
+   ["μὴ" "pasina"]
+   ["ἐν" "muna"]
+   ["πνεύματι" "Mweya"]
+   ["ἁγίῳ." "Mutsvene"]],
+  4
+  [["Διαιρέσεις" "Kusiyanwa"]
+   ["δὲ" "asi"]
+   ["χαρισμάτων" "zvipa"]
+   ["εἰσίν," "zviripo"]
+   ["τὸ" "[art.]"]
+   ["δὲ" "asi"]
+   ["αὐτὸ" "pacharo"]
+   ["πνεῦμα·" "Mweya"]],
+  5
+  [["καὶ" "uye"]
+   ["διαιρέσεις" "kusiyanwa"]
+   ["διακονιῶν" "zvebhizimbo"]
+   ["εἰσιν," "zviripo"]
+   ["καὶ" "uye"]
+   ["ὁ" "[art.]"]
+   ["αὐτὸς" "iyeye pachake"]
+   ["κύριος·" "Tenzi"]],
+  6
+  [["καὶ" "uye"]
+   ["διαιρέσεις" "kusiyanwa"]
+   ["ἐνεργημάτων" "zvebasa"]
+   ["εἰσίν," "zviripo"]
+   ["ὁ" "[art.]"]
+   ["δὲ" "asi"]
+   ["αὐτὸς" "iyeye pachake"]
+   ["θεός," "Mwari"]
+   ["ὁ" "[art.]"]
+   ["ἐνεργῶν" "anoita"]
+   ["τὰ" "[art.]"]
+   ["πάντα" "zvose"]
+   ["ἐν" "muna"]
+   ["πᾶσιν." "zvose"]],
+  7
+  [["ἑκάστῳ" "komwe nerume"]
+   ["δὲ" "asi"]
+   ["δίδοται" "kunopihwa"]
+   ["ἡ" "[art.]"]
+   ["φανέρωσις" "kuratidzwa"]
+   ["τοῦ" "[art.]"]
+   ["πνεύματος" "Mweya"]
+   ["πρὸς" "nekuda"]
+   ["τὸ" "[art.]"]
+   ["συμφέρον." "kubatsira"]],
+  8
+  [["ᾧ" "kune umwe"]
+   ["μὲν" "echokwadi"]
+   ["γὰρ" "nokuti"]
+   ["διὰ" "neunyanzvi hwe"]
+   ["τοῦ" "[art.]"]
+   ["πνεύματος" "Mweya"]
+   ["δίδοται" "kunopihwa"]
+   ["λόγος" "izwi"]
+   ["σοφίας," "renevano"]
+   ["ἄλλῳ" "kune mumwe"]
+   ["δὲ" "asi"]
+   ["λόγος" "izwi"]
+   ["γνώσεως" "rezivo"]
+   ["κατὰ" "maererano"]
+   ["τὸ" "ne"]
+   ["αὐτὸ" "iyo pachayo"]
+   ["πνεῦμα," "Mweya"]],
+  9
+  [["ἑτέρῳ" "kune wakasiyana"]
+   ["πίστις" "rutendo"]
+   ["ἐν" "muna"]
+   ["τῷ" "[art.]"]
+   ["αὐτῷ" "iro pacharo"]
+   ["πνεύματι," "Mweya"]
+   ["ἄλλῳ" "kune mumwe"]
+   ["δὲ" "asi"]
+   ["χαρίσματα" "zvipa"]
+   ["ἰαμάτων" "zvekuporesa"]
+   ["ἐν" "muna"]
+   ["τῷ" "[art.]"]
+   ["ἑνὶ" "rimwe"]
+   ["πνεύματι," "Mweya"]],
+  10
+  [["ἄλλῳ" "kune mumwe"]
+   ["δὲ" "asi"]
+   ["ἐνεργήματα" "mabasa"]
+   ["δυνάμεων," "emasimba"]
+   ["ἄλλῳ" "kune mumwe"]
+   ["δὲ" "asi"]
+   ["προφητεία," "chiporofita"]
+   ["ἄλλῳ" "kune mumwe"]
+   ["δὲ" "asi"]
+   ["διάκρισις" "kupesa mweya"]
+   ["πνευμάτων," "zvimweya"]
+   ["ἑτέρῳ" "kune wakasiyana"]
+   ["γένη" "mhando"]
+   ["γλωσσῶν," "dzendimi"]
+   ["ἄλλῳ" "kune mumwe"]
+   ["δὲ" "asi"]
+   ["ἑρμηνεία" "kuturikira"]
+   ["γλωσσῶν·" "dzendimi"]],
+  11
+  [["πάντα" "Izvi zvose"]
+   ["δὲ" "asi"]
+   ["ταῦτα" "izvi"]
+   ["ἐνεργεῖ" "anoita"]
+   ["τὸ" "[art.]"]
+   ["ἓν" "rimwe"]
+   ["καὶ" "uye"]
+   ["τὸ" "[art.]"]
+   ["αὐτὸ" "iro pacharo"]
+   ["πνεῦμα," "Mweya"]
+   ["διαιροῦν" "achaparadza"]
+   ["ἰδίᾳ" "kega kega"]
+   ["ἑκάστῳ" "komwe nerume"]
+   ["καθὼς" "sokuda"]
+   ["βούλεται." "kwake"]],
+  12
+  [["Καθάπερ" "saizvozvo"]
+   ["γὰρ" "nokuti"]
+   ["τὸ" "[art.]"]
+   ["σῶμα" "muviri"]
+   ["ἕν" "chimwe"]
+   ["ἐστιν" "uri"]
+   ["καὶ" "uye"]
+   ["μέλη" "zviwanikwa"]
+   ["πολλὰ" "zvizhinji"]
+   ["ἔχει," "une"]
+   ["πάντα" "zvose"]
+   ["δὲ" "asi"]
+   ["τὰ" "[art.]"]
+   ["μέλη" "zviwanikwa"]
+   ["τοῦ" "[art.]"]
+   ["σώματος" "vemuviri"]
+   ["πολλὰ" "zvizhinji"]
+   ["ὄντα" "zviri"]
+   ["ἕν" "chimwe"]
+   ["ἐστιν" "iri"]
+   ["σῶμα," "muviri"]
+   ["οὕτως" "naizvozvo"]
+   ["καὶ" "wo"]
+   ["ὁ" "[art.]"]
+   ["Χριστός·" "Kristu"]],
+  13
+  [["καὶ" "nokuti"]
+   ["γὰρ" "wo"]
+   ["ἐν" "muna"]
+   ["ἑνὶ" "mumwe"]
+   ["πνεύματι" "Mweya"]
+   ["ἡμεῖς" "isu"]
+   ["πάντες" "ose"]
+   ["εἰς" "kuita"]
+   ["ἓν" "chimwe"]
+   ["σῶμα" "muviri"]
+   ["ἐβαπτίσθημεν," "takabhatizidzwa"]
+   ["εἴτε" "kana"]
+   ["Ἰουδαῖοι" "vaJudha"]
+   ["εἴτε" "kana"]
+   ["Ἕλληνες," "vaGreki"]
+   ["εἴτε" "kana"]
+   ["δοῦλοι" "varanda"]
+   ["εἴτε" "kana"]
+   ["ἐλεύθεροι," "vakasununguka"]
+   ["καὶ" "uye"]
+   ["πάντες" "ose"]
+   ["ἓν" "chimwe"]
+   ["πνεῦμα" "Mweya"]
+   ["ἐποτίσθημεν." "takapwanyirwa"]],
+  14
+  [["καὶ" "nokuti"]
+   ["γὰρ" "wo"]
+   ["τὸ" "[art.]"]
+   ["σῶμα" "muviri"]
+   ["οὐκ" "hauna"]
+   ["ἔστιν" "kuita"]
+   ["ἓν" "chimwe"]
+   ["μέλος" "chikwanikwa"]
+   ["ἀλλὰ" "asi"]
+   ["πολλά." "zvizhinji"]],
+  15
+  [["ἐὰν" "kana"]
+   ["εἴπῃ" "rikati"]
+   ["ὁ" "[art.]"]
+   ["πούς," "tsoka"]
+   ["ὅτι" "kuti"]
+   ["οὐκ" "handisi"]
+   ["εἰμὶ" "ri"]
+   ["χείρ," "ruwoko"]
+   ["οὐκ" "handisi"]
+   ["εἰμὶ" "ri"]
+   ["ἐκ" "kubva"]
+   ["τοῦ" "[art.]"]
+   ["σώματος," "wemuviri"]
+   ["οὐ" "hazvizere"]
+   ["παρὰ" "nacho"]
+   ["τοῦτο" "izvi"]
+   ["οὐκ" "haana"]
+   ["ἔστιν" "kuita"]
+   ["ἐκ" "kubva"]
+   ["τοῦ" "[art.]"]
+   ["σώματος·" "wemuviri"]],
+  16
+  [["καὶ" "uye"]
+   ["ἐὰν" "kana"]
+   ["εἴπῃ" "[chi.]"]
+   ["τὸ" "zeze"]
+   ["οὖς," "rikati"]
+   ["ὅτι" "handisi"]
+   ["οὐκ" "ri"]
+   ["εἰμὶ" "ziso"]
+   ["ὀφθαλμός," "handisi"]
+   ["οὐκ" "ri"]
+   ["εἰμὶ" "kubva"]
+   ["ἐκ" "[chi.]"]
+   ["τοῦ" "wemuviri"]
+   ["σώματος," "hazvizere"]
+   ["οὐ" "nacho"]
+   ["παρὰ" "izvi"]
+   ["τοῦτο" "haana"]
+   ["οὐκ" "kuita"]
+   ["ἔστιν" "kubva"]
+   ["ἐκ" "[chi.]"]
+   ["τοῦ" "wemuviri"]
+   ["σώματος·" "hazvo"]],
+  17
+  [["εἰ" "kana"]
+   ["ὅλον" "chese"]
+   ["τὸ" "[art.]"]
+   ["σῶμα" "muviri"]
+   ["ὀφθαλμός," "ziso"]
+   ["ποῦ" "kupi"]
+   ["ἡ" "[art.]"]
+   ["ἀκοή;" "kunzwa"]
+   ["εἰ" "kana"]
+   ["ὅλον" "chese"]
+   ["ἀκοή," "kunzwa"]
+   ["ποῦ" "kupi"]
+   ["ἡ" "[art.]"]
+   ["ὄσφρησις;" "kunhuhwirira"]],
+  18
+  [["νυνὶ" "izvezvino"]
+   ["δὲ" "asi"]
+   ["ὁ" "[art.]"]
+   ["θεὸς" "Mwari"]
+   ["ἔθετο" "akaisa"]
+   ["τὰ" "[art.]"]
+   ["μέλη," "zviwanikwa"]
+   ["ἓν" "chimwe"]
+   ["ἕκαστον" "nechimwe"]
+   ["αὐτῶν," "dzawo"]
+   ["ἐν" "muna"]
+   ["τῷ" "[art.]"]
+   ["σώματι" "muwiri"]
+   ["καθὼς" "saka"]
+   ["ἠθέλησεν." "asheedza"]],
+  19
+  [["εἰ" "kana"]
+   ["δὲ" "zve"]
+   ["ἦν" "zvingaita"]
+   ["τὰ" "[art.]"]
+   ["πάντα" "zvose"]
+   ["ἓν" "chimwe"]
+   ["μέλος," "chikwanikwa"]
+   ["ποῦ" "kupi"]
+   ["τὸ" "[art.]"]
+   ["σῶμα;" "muwiri"]],
+  20
+  [["νῦν" "izvezvino"]
+   ["δὲ" "asi"]
+   ["πολλὰ" "zvizhinji"]
+   ["μὲν" "zvirokomoko"]
+   ["μέλη," "zviwanikwa"]
+   ["ἓν" "chimwe"]
+   ["δὲ" "asi"]
+   ["σῶμα." "muwiri"]],
+  21
+  [["οὐ" "haasi"]
+   ["δύναται" "haagoni"]
+   ["δὲ" "asi"]
+   ["ὁ" "[art.]"]
+   ["ὀφθαλμὸς" "ziso"]
+   ["εἰπεῖν" "kuti"]
+   ["τῇ" "[art.]"]
+   ["χειρί," "ruwoko"]
+   ["χρείαν" "chidikanwa"]
+   ["σου" "yako"]
+   ["οὐκ" "hauna"]
+   ["ἔχω," "kana"]
+   ["ἢ" "kana"]
+   ["πάλιν" "zvakare"]
+   ["ἡ" "[art.]"]
+   ["κεφαλὴ" "musoro"]
+   ["τοῖς" "[art.]"]
+   ["ποσίν," "tsvimbo"]
+   ["χρείαν" "chidikanwa"]
+   ["ὑμῶν" "venyu"]
+   ["οὐκ" "hauna"]
+   ["ἔχω·" "kuva"]],
+  22
+  [["ἀλλὰ" "asi"]
+   ["πολλῷ" "zvakanyanya"]
+   ["μᾶλλον" "kupfuura"]
+   ["τὰ" "[art.]"]
+   ["δοκοῦντα" "zvinoita senge"]
+   ["μέλη" "zvigumbeze"]
+   ["τοῦ" "[art.]"]
+   ["σώματος" "muwiri"]
+   ["ἀσθενέστερα" "zvisina simba"]
+   ["ὑπάρχειν" "kuva"]
+   ["ἀναγκαῖά" "zvinodikanwa"]
+   ["ἐστιν," "zviri"]],
+  23
+  [["καὶ" "uye"]
+   ["ἃ" "izvo"]
+   ["δοκοῦμεν" "tinoona"]
+   ["ἀτιμότερα" "zvisina rukudzo"]
+   ["εἶναι" "kuva"]
+   ["τοῦ" "[art.]"]
+   ["σώματος," "muwiri"]
+   ["τούτοις" "aya"]
+   ["τιμὴν" "rukudzo"]
+   ["περισσοτέραν" "rwakawanda"]
+   ["περιτίθεμεν," "tinopfekedza"]
+   ["καὶ" "uye"]
+   ["τὰ" "[art.]"]
+   ["ἀσχήμονα" "zvisina kunaka"]
+   ["ἡμῶν" "vedu"]
+   ["εὐσχημοσύνην" "kunaka"]
+   ["περισσοτέραν" "kwakawanda"]
+   ["ἔχει," "zvine"]],
+  24
+  [["τὰ" "[art.]"]
+   ["δὲ" "asi"]
+   ["εὐσχήμονα" "zvine rukudzo"]
+   ["ἡμῶν" "vedu"]
+   ["οὐ" "hazvina"]
+   ["χρείαν" "chidikanwa"]
+   ["ἔχει." "chayo"]
+   ["ἀλλὰ" "asi"]
+   ["ὁ" "[art.]"]
+   ["θεὸς" "Mwari"]
+   ["συνεκέρασεν" "akasanganisa"]
+   ["τὸ" "[art.]"]
+   ["σῶμα," "muwiri"]
+   ["τῷ" "[art.]"]
+   ["ὑστερουμένῳ" "ushoma"]
+   ["περισσοτέραν" "yakawanda"]
+   ["δοὺς" "achipa"]
+   ["τιμήν," "rukudzo"]],
+  25
+  [["ἵνα" "kuti"]
+   ["μὴ" "kuti isu"]
+   ["ᾖ" "ri"]
+   ["σχίσματα" "maroko"]
+   ["ἐν" "muku"]
+   ["τῷ" "[art.]"]
+   ["σώματι," "muwiri"]
+   ["ἀλλὰ" "asi"]
+   ["τὸ" "[art.]"]
+   ["αὐτὸ" "chawo"]
+   ["ὑπὲρ" "nezve"]
+   ["ἀλλήλων" "vamwe"]
+   ["μεριμνῶσιν" "vaonge"]
+   ["τὰ" "[art.]"]
+   ["μέλη." "zvigumbeze"]],
+  26
+  [["καὶ" "uye"]
+   ["εἴτε" "kana"]
+   ["πάσχει" "rinotambudzika"]
+   ["ἓν" "chigumbeze"]
+   ["μέλος," "chimwe"]
+   ["συνπάσχει" "rinotambudzikawo"]
+   ["πάντα" "zvigumbeze"]
+   ["τὰ" "zvose"]
+   ["μέλη·" "[art.]"]
+   ["εἴτε" "kana"]
+   ["δοξάζεται" "rinorumbidzwa"]
+   ["μέλος," "chigumbeze"]
+   ["συνχαίρει" "anofarawo"]
+   ["πάντα" "zvose"]
+   ["τὰ" "[art.]"]
+   ["μέλη." "zvigumbeze"]],
+  27
+  [["ὑμεῖς" "Imi"]
+   ["δέ" "ndimi"]
+   ["ἐστε" "muri"]
+   ["σῶμα" "muwiri"]
+   ["Χριστοῦ" "waKristu"]
+   ["καὶ" "uye"]
+   ["μέλη" "zvigumbeze"]
+   ["ἐκ" "kubva"]
+   ["μέρους." "muchidimbu"]],
+  28
+  [["καὶ" "uye"]
+   ["οὓς" "avo"]
+   ["μὲν" "echokwadi"]
+   ["ἔθετο" "akaisa"]
+   ["ὁ" "[art.]"]
+   ["θεὸς" "Mwari"]
+   ["ἐν" "muna"]
+   ["τῇ" "[art.]"]
+   ["ἐκκλησίᾳ" "mushando"]
+   ["πρῶτον" "nokutanga"]
+   ["ἀποστόλους," "zutumwa"]
+   ["δεύτερον" "chipiri"]
+   ["προφήτας," "maporofita"]
+   ["τρίτον" "chitatu"]
+   ["διδασκάλους," "vadzidzisi"]
+   ["ἔπειτα" "nezvechishure"]
+   ["δυνάμεις," "masimba"]
+   ["ἔπειτα" "nezvechishure"]
+   ["χαρίσματα" "makaretsa"]
+   ["ἰαμάτων," "ezviporeso"]
+   ["ἀντιλήμψεις," "rubatsiro"]
+   ["κυβερνήσεις," "nungamiro"]
+   ["γένη" "mhuri"]
+   ["γλωσσῶν." "dzentaurwo"]],
+  29
+  [["μὴ" "kune here"]
+   ["πάντες" "vose"]
+   ["ἀπόστολοι;" "zutumwa"]
+   ["μὴ" "kune here"]
+   ["πάντες" "vose"]
+   ["προφῆται;" "maporofita"]
+   ["μὴ" "kune here"]
+   ["πάντες" "vose"]
+   ["διδάσκαλοι;" "vadzidzisi"]
+   ["μὴ" "kane here"]
+   ["πάντες" "vose"]
+   ["δυνάμεις;" "masimba"]],
+  30
+  [["μὴ" "here"]
+   ["πάντες" "vose"]
+   ["χαρίσματα" "zvipoko"]
+   ["ἔχουσιν" "vane"]
+   ["ἰαμάτων;" "zvekurapisa"]
+   ["μὴ" "here"]
+   ["πάντες" "vose"]
+   ["γλώσσαις" "nendimi"]
+   ["λαλοῦσιν;" "vanotaura"]
+   ["μὴ" "here"]
+   ["πάντες" "vose"]
+   ["διερμηνεύουσιν;" "vanodudzira"]],
+  31
+  [["ζηλοῦτε" "shuvirai"]
+   ["δὲ" "asi"]
+   ["τὰ" "[art.]"]
+   ["χαρίσματα" "zvipoko"]
+   ["τὰ" "[art.]"]
+   ["μείζονα." "zvikuru"]
+   ["καὶ" "uye"]
+   ["ἔτι" "zvakare"]
+   ["καθ'" "maererano"]
+   ["ὑπερβολὴν" "kupfuurira"]
+   ["ὁδὸν" "nzira"]
+   ["ὑμῖν" "kwamuri"]
+   ["δείκνυμι." "ndinokuratidza"]]},
+ :book :1-corinthians,
+ :state :generated,
+ :source
+ "Tischendorf 8th ed. (1869), MorphGNT word-per-line transcription v1.4 — one gloss per token",
+ :lang :sn,
+ :chapter 12,
+ :sweep
+ [{:step :article-mark,
+   :at "2026-10-13T15:54:44.407613557Z",
+   :mark "[art.]",
+   :folded 31}],
+ :receipts
+ {7 "2026-10-10T18:48:31.672440508Z",
+  20 "2026-10-10T18:48:31.672440508Z",
+  27 "2026-10-10T18:48:31.672440508Z",
+  1 "2026-10-10T18:48:31.672440508Z",
+  24 "2026-10-10T18:48:31.672440508Z",
+  4 "2026-10-10T18:48:31.672440508Z",
+  15 "2026-10-10T18:48:31.672440508Z",
+  21 "2026-10-10T18:48:31.672440508Z",
+  31 "2026-10-10T18:48:31.672440508Z",
+  13 "2026-10-10T18:48:31.672440508Z",
+  22 "2026-10-10T18:48:31.672440508Z",
+  29 "2026-10-10T18:48:31.672440508Z",
+  6 "2026-10-10T18:48:31.672440508Z",
+  28 "2026-10-10T18:48:31.672440508Z",
+  25 "2026-10-10T18:48:31.672440508Z",
+  17 "2026-10-10T18:48:31.672440508Z",
+  3 "2026-10-10T18:48:31.672440508Z",
+  12 "2026-10-10T18:48:31.672440508Z",
+  2 "2026-10-10T18:48:31.672440508Z",
+  23 "2026-10-10T18:48:31.672440508Z",
+  19 "2026-10-10T18:48:31.672440508Z",
+  11 "2026-10-10T18:48:31.672440508Z",
+  9 "2026-10-10T18:48:31.672440508Z",
+  5 "2026-10-10T18:48:31.672440508Z",
+  14 "2026-10-10T18:48:31.672440508Z",
+  26 "2026-10-10T18:48:31.672440508Z",
+  16 "2026-10-10T18:48:31.672440508Z",
+  30 "2026-10-10T18:48:31.672440508Z",
+  10 "2026-10-10T18:48:31.672440508Z",
+  18 "2026-10-10T18:48:31.672440508Z",
+  8 "2026-10-10T18:48:31.672440508Z"},
+ :runs
+ {"2026-10-10T18:48:31.672440508Z"
+  {:model "glm-5.3",
+   :prompt-version "2026-10-10.8",
+   :validator-version "2026-10-10.5",
+   :source-fingerprint
+   "264a139613e3627fb966cf8e63315e239abb6ac0d1fa6edfe715897ba3c8230e"}},
+ :model "glm-5.3"}

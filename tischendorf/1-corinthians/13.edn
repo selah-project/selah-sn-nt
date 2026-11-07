@@ -1,0 +1,239 @@
+{:lang :sn,
+ :book :1-corinthians,
+ :chapter 13,
+ :source
+ "Tischendorf 8th ed. (1869), MorphGNT word-per-line transcription v1.4 — one gloss per token",
+ :model "glm-5.3",
+ :runs
+ {"2026-10-10T18:48:31.672440508Z"
+  {:model "glm-5.3",
+   :prompt-version "2026-10-10.8",
+   :validator-version "2026-10-10.5",
+   :source-fingerprint
+   "264a139613e3627fb966cf8e63315e239abb6ac0d1fa6edfe715897ba3c8230e"}},
+ :receipts
+ {1 "2026-10-10T18:48:31.672440508Z",
+  2 "2026-10-10T18:48:31.672440508Z",
+  3 "2026-10-10T18:48:31.672440508Z",
+  4 "2026-10-10T18:48:31.672440508Z",
+  5 "2026-10-10T18:48:31.672440508Z",
+  6 "2026-10-10T18:48:31.672440508Z",
+  7 "2026-10-10T18:48:31.672440508Z",
+  8 "2026-10-10T18:48:31.672440508Z",
+  9 "2026-10-10T18:48:31.672440508Z",
+  10 "2026-10-10T18:48:31.672440508Z",
+  11 "2026-10-10T18:48:31.672440508Z",
+  12 "2026-10-10T18:48:31.672440508Z",
+  13 "2026-10-10T18:48:31.672440508Z"},
+ :state :generated,
+ :verses
+ {1
+  [["Ἐὰν" "kana"]
+   ["ταῖς" "[art.]"]
+   ["γλώσσαις" "mitauro"]
+   ["τῶν" "[art.]"]
+   ["ἀνθρώπων" "vanhu"]
+   ["λαλῶ" "ndataura"]
+   ["καὶ" "uye"]
+   ["τῶν" "[art.]"]
+   ["ἀγγέλων," "ngiroji"]
+   ["ἀγάπην" "rutendo"]
+   ["δὲ" "asi"]
+   ["μὴ" "kuti"]
+   ["ἔχω," "ndine"]
+   ["γέγονα" "ndave"]
+   ["χαλκὸς" "ndarama"]
+   ["ἠχῶν" "ichipfuma"]
+   ["ἢ" "kana"]
+   ["κύμβαλον" "ngoma"]
+   ["ἀλαλάζον." "ichidavira"]],
+  2
+  [["καὶ" "uye"]
+   ["ἐὰν" "kana"]
+   ["ἔχω" "ndine"]
+   ["προφητείαν" "uporofita"]
+   ["καὶ" "uye"]
+   ["εἰδῶ" "ndizive"]
+   ["τὰ" "[art.]"]
+   ["μυστήρια" "zvinonyenga"]
+   ["πάντα" "zvose"]
+   ["καὶ" "uye"]
+   ["πᾶσαν" "yose"]
+   ["τὴν" "[art.]"]
+   ["γνῶσιν," "ruzivo"]
+   ["καὶ" "uye"]
+   ["ἐὰν" "kana"]
+   ["ἔχω" "ndine"]
+   ["πᾶσαν" "yose"]
+   ["τὴν" "[art.]"]
+   ["πίστιν" "rutendo"]
+   ["ὥστε" "kuti"]
+   ["ὄρη" "makomo"]
+   ["μεθιστάναι," "kufambisa"]
+   ["ἀγάπην" "rutendo"]
+   ["δὲ" "asi"]
+   ["μὴ" "kuti"]
+   ["ἔχω," "ndine"]
+   ["οὐθέν" "hapana"]
+   ["εἰμι." "ndiri"]],
+  3
+  [["καὶ" "uye"]
+   ["ἐὰν" "kana"]
+   ["ψωμίσω" "ndidzipire"]
+   ["πάντα" "zvose"]
+   ["τὰ" "[art.]"]
+   ["ὑπάρχοντά" "zvandiri nazvo"]
+   ["μου," "wangu"]
+   ["καὶ" "uye"]
+   ["ἐὰν" "kana"]
+   ["παραδῶ" "ndikazvivumire"]
+   ["τὸ" "[art.]"]
+   ["σῶμά" "muviri"]
+   ["μου" "wangu"]
+   ["ἵνα" "kuti"]
+   ["καυθήσομαι," "ndipiswe"]
+   ["ἀγάπην" "rutendo"]
+   ["δὲ" "asi"]
+   ["μὴ" "kuti"]
+   ["ἔχω," "ndine"]
+   ["οὐθὲν" "hapana"]
+   ["ὠφελοῦμαι." "ndinobatsirwa"]],
+  4
+  [["ἡ" "[art.]"]
+   ["ἀγάπη" "rutendo"]
+   ["μακροθυμεῖ," "runonatsa mwoyo"]
+   ["χρηστεύεται" "rune ushavi"]
+   ["ἡ" "[art.]"]
+   ["ἀγάπη," "rutendo"]
+   ["οὐ" "hauna"]
+   ["ζηλοῖ," "runoshuvira"]
+   ["ἡ" "[art.]"]
+   ["ἀγάπη" "rutendo"]
+   ["οὐ" "hauna"]
+   ["περπερεύεται," "runozvitutumadza"]
+   ["οὐ" "hauna"]
+   ["φυσιοῦται," "runozvikudza"]],
+  5
+  [["οὐκ" "hauna"]
+   ["ἀσχημονεῖ," "kunyanyisa"]
+   ["οὐ" "hauna"]
+   ["ζητεῖ" "rinotsvaga"]
+   ["τὰ" "[art.]"]
+   ["ἑαυτῆς," "zwaro"]
+   ["οὐ" "hauna"]
+   ["παροξύνεται," "runokwanisa"]
+   ["οὐ" "hauna"]
+   ["λογίζεται" "rinoverenga"]
+   ["τὸ" "[art.]"]
+   ["κακόν," "zvakaipa"]],
+  6
+  [["οὐ" "hauna"]
+   ["χαίρει" "rufaro"]
+   ["ἐπὶ" "na"]
+   ["τῇ" "[art.]"]
+   ["ἀδικίᾳ," "rusarura"]
+   ["συνχαίρει" "unofara"]
+   ["δὲ" "asi"]
+   ["τῇ" "[art.]"]
+   ["ἀληθείᾳ·" "chokwadi"]],
+  7
+  [["πάντα" "zvose"]
+   ["στέγει," "rinotsvindira"]
+   ["πάντα" "zvose"]
+   ["πιστεύει," "rinotenda"]
+   ["πάντα" "zvose"]
+   ["ἐλπίζει," "rinotarisira"]
+   ["πάντα" "zvose"]
+   ["ὑπομένει." "rinomirira"]],
+  8
+  [["Ἡ" "[art.]"]
+   ["ἀγάπη" "rutendo"]
+   ["οὐδέποτε" "kusvika nguva dzose"]
+   ["πίπτει·" "hunowira"]
+   ["εἴτε" "kana"]
+   ["δὲ" "zvino"]
+   ["προφητεῖαι," "zviporofita"]
+   ["καταργηθήσονται·" "zvichabhviswa"]
+   ["εἴτε" "kana"]
+   ["γλῶσσαι," "mitauro"]
+   ["παύσονται·" "ichaita magumo"]
+   ["εἴτε" "kana"]
+   ["γνῶσις," "ruzivo"]
+   ["καταργηθήσεται." "rubhviswa"]],
+  9
+  [["ἐκ" "kubva"]
+   ["μέρους" "chikamu"]
+   ["γὰρ" "nokuti"]
+   ["γινώσκομεν" "tinoziva"]
+   ["καὶ" "uye"]
+   ["ἐκ" "kubva"]
+   ["μέρους" "chikamu"]
+   ["προφητεύομεν·" "tinoporofita"]],
+  10
+  [["ὅταν" "panguva"]
+   ["δὲ" "zvino"]
+   ["ἔλθῃ" "yasvika"]
+   ["τὸ" "[art.]"]
+   ["τέλειον," "chinopfuura"]
+   ["τὸ" "[art.]"]
+   ["ἐκ" "kubva"]
+   ["μέρους" "chikamu"]
+   ["καταργηθήσεται." "chichabhviswa"]],
+  11
+  [["ὅτε" "panguva"]
+   ["ἤμην" "ndanga ndiri"]
+   ["νήπιος," "mwana mudiki"]
+   ["ἐλάλουν" "ndaitaura"]
+   ["ὡς" "sokuda"]
+   ["νήπιος," "mwana mudiki"]
+   ["ἐφρόνουν" "ndaifunga"]
+   ["ὡς" "sokuda"]
+   ["νήπιος," "mwana mudiki"]
+   ["ἐλογιζόμην" "ndaidavira"]
+   ["ὡς" "sokuda"]
+   ["νήπιος·" "mwana mudiki"]
+   ["ὅτε" "panguva"]
+   ["γέγονα" "ndava"]
+   ["ἀνήρ," "murume"]
+   ["κατήργηκα" "ndabvisa"]
+   ["τὰ" "[art.]"]
+   ["τοῦ" "[art.]"]
+   ["νηπίου." "yemwana mudiki"]],
+  12
+  [["βλέπομεν" "tiona"]
+   ["γὰρ" "nokuti"]
+   ["ἄρτι" "izvezvi"]
+   ["δι'" "kuburikidza"]
+   ["ἐσόπτρου" "chitubu"]
+   ["ἐν" "muma"]
+   ["αἰνίγματι," "zvinoverengwa zvisina pachena"]
+   ["τότε" "panguva iyoyo"]
+   ["δὲ" "asi"]
+   ["πρόσωπον" "chiso"]
+   ["πρὸς" "kuna"]
+   ["πρόσωπον·" "chiso"]
+   ["ἄρτι" "izvezvi"]
+   ["γινώσκω" "ndinoziva"]
+   ["ἐκ" "kubva"]
+   ["μέρους," "chikamu"]
+   ["τότε" "panguva iyoyo"]
+   ["δὲ" "asi"]
+   ["ἐπιγνώσομαι" "ndichazivaziva"]
+   ["καθὼς" "sekure"]
+   ["καὶ" "nezve"]
+   ["ἐπεγνώσθην." "ndakazivaziva"]],
+  13
+  [["νυνὶ" "izvezvi"]
+   ["δὲ" "asi"]
+   ["μένει" "chinogara"]
+   ["πίστις," "rutendo"]
+   ["ἐλπίς," "chido"]
+   ["ἀγάπη," "rudo"]
+   ["τὰ" "[art.]"]
+   ["τρία" "nhatu"]
+   ["ταῦτα·" "izvi"]
+   ["μείζων" "mukuru"]
+   ["δὲ" "asi"]
+   ["τούτων" "izvi"]
+   ["ἡ" "[art.]"]
+   ["ἀγάπη." "rudo"]]}}

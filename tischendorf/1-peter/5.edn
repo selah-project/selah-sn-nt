@@ -1,0 +1,252 @@
+{:lang :sn,
+ :book :1-peter,
+ :chapter 5,
+ :source
+ "Tischendorf 8th ed. (1869), MorphGNT word-per-line transcription v1.4 — one gloss per token",
+ :model "glm-5.3",
+ :runs
+ {"2026-10-10T18:48:31.672440508Z"
+  {:model "glm-5.3",
+   :prompt-version "2026-10-10.8",
+   :validator-version "2026-10-10.5",
+   :source-fingerprint
+   "605161da0802634b9f586478d7f54a1ad219d79f2cfdf5aea6e84d6df8b2864a"}},
+ :receipts
+ {1 "2026-10-10T18:48:31.672440508Z",
+  2 "2026-10-10T18:48:31.672440508Z",
+  3 "2026-10-10T18:48:31.672440508Z",
+  4 "2026-10-10T18:48:31.672440508Z",
+  5 "2026-10-10T18:48:31.672440508Z",
+  6 "2026-10-10T18:48:31.672440508Z",
+  7 "2026-10-10T18:48:31.672440508Z",
+  8 "2026-10-10T18:48:31.672440508Z",
+  9 "2026-10-10T18:48:31.672440508Z",
+  10 "2026-10-10T18:48:31.672440508Z",
+  11 "2026-10-10T18:48:31.672440508Z",
+  12 "2026-10-10T18:48:31.672440508Z",
+  13 "2026-10-10T18:48:31.672440508Z",
+  14 "2026-10-10T18:48:31.672440508Z"},
+ :state :generated,
+ :verses
+ {1
+  [["Πρεσβυτέρους" "vakuru"]
+   ["οὖν" "naizvozvo"]
+   ["τοὺς" "[art.]"]
+   ["ἐν" "mu"]
+   ["ὑμῖν" "imi"]
+   ["παρακαλῶ" "ndinokumbira"]
+   ["ὁ" "[art.]"]
+   ["συμπρεσβύτερος" "munhengo yevakuru"]
+   ["καὶ" "uye"]
+   ["μάρτυς" "mhupi"]
+   ["τῶν" "[art.]"]
+   ["τοῦ" "[art.]"]
+   ["Χριστοῦ" "kwaKristu"]
+   ["παθημάτων," "matambudziko"]
+   ["ὁ" "[art.]"]
+   ["καὶ" "uye"]
+   ["τῆς" "[art.]"]
+   ["μελλούσης" "ichaita"]
+   ["ἀποκαλύπτεσθαι" "kufugurwa"]
+   ["δόξης" "kukudziwa"]
+   ["κοινωνός·" "mubatanidzwa"]],
+  2
+  [["ποιμάνατε" "fudzai"]
+   ["τὸ" "[art.]"]
+   ["ἐν" "mu"]
+   ["ὑμῖν" "imi"]
+   ["ποίμνιον" "danga"]
+   ["τοῦ" "[art.]"]
+   ["θεοῦ," "Mwari"]
+   ["μὴ" "usa"]
+   ["ἀναγκαστῶς" "nokumanikidzwa"]
+   ["ἀλλὰ" "asi"]
+   ["ἑκουσίως" "nokuda"]
+   ["κατὰ" "maererano"]
+   ["θεόν," "naMwari"]
+   ["μηδὲ" "kwete futi"]
+   ["αἰσχροκερδῶς" "nekuda pemari"]
+   ["ἀλλὰ" "asi"]
+   ["προθύμως," "nemwoyo wose"]],
+  3
+  [["μηδ'" "kwete futi"]
+   ["ὡς" "sa"]
+   ["κατακυριεύοντες" "vachitonga"]
+   ["τῶν" "[art.]"]
+   ["κλήρων" "zvikwata"]
+   ["ἀλλὰ" "asi"]
+   ["τύποι" "mifananidzo"]
+   ["γινόμενοι" "mukuva"]
+   ["τοῦ" "[art.]"]
+   ["ποιμνίου·" "danga"]],
+  4
+  [["καὶ" "uye"]
+   ["φανερωθέντος" "kuonekwa"]
+   ["τοῦ" "[art.]"]
+   ["ἀρχιποίμενος" "Mufudzi Mukuru"]
+   ["κομιεῖσθε" "muchawana"]
+   ["τὸν" "[art.]"]
+   ["ἀμαράντινον" "risinganyangarika"]
+   ["τῆς" "[art.]"]
+   ["δόξης" "rekukudziwa"]
+   ["στέφανον." "korona"]],
+  5
+  [["Ὁμοίως," "zvakafanira"]
+   ["νεώτεροι," "vechidiki"]
+   ["ὑποτάγητε" "teerai"]
+   ["πρεσβυτέροις." "kuvakuru"]
+   ["πάντες" "mese"]
+   ["δὲ" "asi"]
+   ["ἀλλήλοις" "mumwe nomumwe"]
+   ["τὴν" "[art.]"]
+   ["ταπεινοφροσύνην" "kudzikama"]
+   ["ἐγκομβώσασθε," "mukave"]
+   ["ὅτι" "nekuti"]
+   ["[ὁ]" "[art.]"]
+   ["θεὸς" "Mwari"]
+   ["ὑπερηφάνοις" "vakazvitutumadza"]
+   ["ἀντιτάσσεται," "anopikisa"]
+   ["ταπεινοῖς" "vanodzikama"]
+   ["δὲ" "asi"]
+   ["δίδωσιν" "anopa"]
+   ["χάριν." "nyasha"]],
+  6
+  [["ταπεινώθητε" "dzikamai"]
+   ["οὖν" "naizvozvo"]
+   ["ὑπὸ" "pasi pa"]
+   ["τὴν" "[art.]"]
+   ["κραταιὰν" "rine simba"]
+   ["χεῖραν" "ruoko"]
+   ["τοῦ" "[art.]"]
+   ["θεοῦ," "Mwari"]
+   ["ἵνα" "kuti"]
+   ["ὑμᾶς" "imi"]
+   ["ὑψώσῃ" "atisimudze"]
+   ["ἐν" "mu"]
+   ["καιρῷ," "nguva"]],
+  7
+  [["πᾶσαν" "dzose"]
+   ["τὴν" "[art.]"]
+   ["μέριμναν" "hanya"]
+   ["ὑμῶν" "yenyu"]
+   ["ἐπιρίψαντες" "mukanda"]
+   ["ἐπ'" "pa"]
+   ["αὐτόν," "iye"]
+   ["ὅτι" "nekuti"]
+   ["αὐτῷ" "kwaari"]
+   ["μέλει" "zvine"]
+   ["περὶ" "nezve"]
+   ["ὑμῶν." "yenyu"]],
+  8
+  [["Νήψατε," "Zvininipisai"]
+   ["γρηγορήσατε." "Mhararirei"]
+   ["ὁ" "[art.]"]
+   ["ἀντίδικος" "mupikisi"]
+   ["ὑμῶν" "yenyu"]
+   ["διάβολος" "Satani"]
+   ["ὡς" "sa"]
+   ["λέων" "shumba"]
+   ["ὠρυόμενος" "ichizhomoka"]
+   ["περιπατεῖ" "anofamba"]
+   ["ζητῶν" "achitsvaga"]
+   ["τίνα" "ani"]
+   ["καταπιεῖν·" "kumedza"]],
+  9
+  [["ᾧ" "kwaari"]
+   ["ἀντίστητε" "Pikisai"]
+   ["στερεοὶ" "makasimba"]
+   ["τῇ" "[art.]"]
+   ["πίστει," "rutendo"]
+   ["εἰδότες" "muchiziva"]
+   ["τὰ" "[art.]"]
+   ["αὐτὰ" "zvose"]
+   ["τῶν" "[art.]"]
+   ["παθημάτων" "zvitambudziko"]
+   ["τῇ" "[art.]"]
+   ["ἐν" "mu"]
+   ["τῷ" "[art.]"]
+   ["κόσμῳ" "nyika"]
+   ["ὑμῶν" "yenyu"]
+   ["ἀδελφότητι" "kuhama"]
+   ["ἐπιτελεῖσθαι." "kuitika"]],
+  10
+  [["ὁ" "[art.]"]
+   ["δὲ" "asi"]
+   ["θεὸς" "Mwari"]
+   ["πάσης" "yose"]
+   ["χάριτος," "nyasha"]
+   ["ὁ" "[art.]"]
+   ["καλέσας" "akadayira"]
+   ["ὑμᾶς" "imi"]
+   ["εἰς" "kuitira"]
+   ["τὴν" "[art.]"]
+   ["αἰώνιον" "hengama"]
+   ["αὐτοῦ" "wake"]
+   ["δόξαν" "rukudzo"]
+   ["ἐν" "muna"]
+   ["Χριστῷ," "Kristu"]
+   ["ὀλίγον" "kanguvana"]
+   ["παθόντας" "tamutambudzika"]
+   ["αὐτὸς" "iyeye"]
+   ["καταρτίσει," "achazvigadzirisa"]
+   ["στηρίξει," "achasimbidza"]
+   ["σθενώσει," "ochedza simba"]
+   ["θεμελιώσει." "achave akadzika-tsivi"]],
+  11
+  [["αὐτῷ" "kwaari"]
+   ["τὸ" "[art.]"]
+   ["κράτος" "simba"]
+   ["εἰς" "kusingaperi"]
+   ["τοὺς" "[art.]"]
+   ["αἰῶνας" "nhengo dzose"]
+   ["τῶν" "[art.]"]
+   ["αἰώνων," "enyika"]
+   ["ἀμήν." "amhenyi"]],
+  12
+  [["Διὰ" "Nekuda"]
+   ["Σιλουανοῦ" "Siluvanu"]
+   ["ὑμῖν" "kwamuri"]
+   ["τοῦ" "[art.]"]
+   ["πιστοῦ" "watendeka"]
+   ["ἀδελφοῦ," "mukoma"]
+   ["ὡς" "sekuziva"]
+   ["λογίζομαι," "ndinoverenga"]
+   ["δι'" "nekuda"]
+   ["ὀλίγων" "shoma"]
+   ["ἔγραψα," "ndakanyora"]
+   ["παρακαλῶν" "ndichikurudzira"]
+   ["καὶ" "uye"]
+   ["ἐπιμαρτυρῶν" "ndichipupa chiitiko"]
+   ["ταύτην" "iya"]
+   ["εἶναι" "kuita"]
+   ["ἀληθῆ" "chokwadi"]
+   ["χάριν" "nyasha"]
+   ["τοῦ" "[art.]"]
+   ["θεοῦ·" "Mwari"]
+   ["εἰς" "kuitira"]
+   ["ἣν" "amuri"]
+   ["στῆτε." "mugaramire"]],
+  13
+  [["ἀσπάζεται" "anonamata"]
+   ["ὑμᾶς" "amuri"]
+   ["ἡ" "[art.]"]
+   ["ἐν" "muna"]
+   ["Βαβυλῶνι" "Bhabhironi"]
+   ["συνεκλεκτὴ" "vasarudzwa pamwechete"]
+   ["καὶ" "uye"]
+   ["Μᾶρκος" "Marko"]
+   ["ὁ" "[art.]"]
+   ["υἱός" "mukomana"]
+   ["μου." "wangu"]],
+  14
+  [["ἀσπάσασθε" "Namatanai"]
+   ["ἀλλήλους" "mumwe nomumwe"]
+   ["ἐν" "ne"]
+   ["φιλήματι" "chishuvo"]
+   ["ἀγάπης." "chorudo"]
+   ["Εἰρήνη" "Runyararo"]
+   ["ὑμῖν" "nemi"]
+   ["πᾶσιν" "vose"]
+   ["τοῖς" "[art.]"]
+   ["ἐν" "vari"]
+   ["Χριστῷ." "munaKristu"]]}}

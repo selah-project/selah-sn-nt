@@ -1,0 +1,263 @@
+{:lang :sn,
+ :book :1-corinthians,
+ :chapter 5,
+ :source
+ "Tischendorf 8th ed. (1869), MorphGNT word-per-line transcription v1.4 — one gloss per token",
+ :model "glm-5.3",
+ :runs
+ {"2026-10-10T18:48:31.672440508Z"
+  {:model "glm-5.3",
+   :prompt-version "2026-10-10.8",
+   :validator-version "2026-10-10.5",
+   :source-fingerprint
+   "264a139613e3627fb966cf8e63315e239abb6ac0d1fa6edfe715897ba3c8230e"}},
+ :receipts
+ {1 "2026-10-10T18:48:31.672440508Z",
+  2 "2026-10-10T18:48:31.672440508Z",
+  3 "2026-10-10T18:48:31.672440508Z",
+  4 "2026-10-10T18:48:31.672440508Z",
+  5 "2026-10-10T18:48:31.672440508Z",
+  6 "2026-10-10T18:48:31.672440508Z",
+  7 "2026-10-10T18:48:31.672440508Z",
+  8 "2026-10-10T18:48:31.672440508Z",
+  9 "2026-10-10T18:48:31.672440508Z",
+  10 "2026-10-10T18:48:31.672440508Z",
+  11 "2026-10-10T18:48:31.672440508Z",
+  12 "2026-10-10T18:48:31.672440508Z",
+  13 "2026-10-10T18:48:31.672440508Z"},
+ :state :generated,
+ :verses
+ {1
+  [["Ὅλως" "zvachose"]
+   ["ἀκούεται" "kunzwika"]
+   ["ἐν" "mu"]
+   ["ὑμῖν" "kwamuri"]
+   ["πορνεία," "upombwe"]
+   ["καὶ" "uye"]
+   ["τοιαύτη" "yakadaro"]
+   ["πορνεία" "upombwe"]
+   ["ἥτις" "iyo"]
+   ["οὐδὲ" "kwete zvose"]
+   ["ἐν" "mu"]
+   ["τοῖς" "[art.]"]
+   ["ἔθνεσιν," "matunhu"]
+   ["ὥστε" "sokuti"]
+   ["γυναῖκά" "mukadzi"]
+   ["τινα" "mumwe"]
+   ["τοῦ" "[art.]"]
+   ["πατρὸς" "baba"]
+   ["ἔχειν." "kuva naro"]],
+  2
+  [["καὶ" "uye"]
+   ["ὑμεῖς" "imi"]
+   ["πεφυσιωμένοι" "makazvitutumadza"]
+   ["ἐστέ," "muri"]
+   ["καὶ" "uye"]
+   ["οὐχὶ" "kwete"]
+   ["μᾶλλον" "zviri nani"]
+   ["ἐπενθήσατε," "makarira"]
+   ["ἵνα" "kuti"]
+   ["ἀρθῇ" "abviswe"]
+   ["ἐκ" "kubva"]
+   ["μέσου" "pakati"]
+   ["ὑμῶν" "penyu"]
+   ["ὁ" "[art.]"]
+   ["τὸ" "[art.]"]
+   ["ἔργον" "chiito"]
+   ["τοῦτο" "izvi"]
+   ["πράξας;" "akaita"]],
+  3
+  [["ἐγὼ" "ini"]
+   ["μὲν" "zvirokwazvo"]
+   ["γάρ," "nokuti"]
+   ["ἀπὼν" "ndiri kure"]
+   ["τῷ" "[art.]"]
+   ["σώματι" "muviri"]
+   ["παρὼν" "ndiri po"]
+   ["δὲ" "asi"]
+   ["τῷ" "[art.]"]
+   ["πνεύματι," "mweya"]
+   ["ἤδη" "zvino"]
+   ["κέκρικα" "ndaita mutongo"]
+   ["ὡς" "sokuda"]
+   ["παρὼν" "ndiri po"]
+   ["τὸν" "[art.]"]
+   ["οὕτως" "naizvozvo"]
+   ["τοῦτο" "izvi"]
+   ["κατεργασάμενον" "akaita"]],
+  4
+  [["ἐν" "mu"]
+   ["τῷ" "[art.]"]
+   ["ὀνόματι" "zita"]
+   ["τοῦ" "[art.]"]
+   ["κυρίου" "Ishe"]
+   ["Ἰησοῦ," "Jesu"]
+   ["συναχθέντων" "vasangana"]
+   ["ὑμῶν" "penyu"]
+   ["καὶ" "uye"]
+   ["τοῦ" "[art.]"]
+   ["ἐμοῦ" "angu"]
+   ["πνεύματος" "mweya"]
+   ["σὺν" "pamwe chete"]
+   ["τῇ" "[art.]"]
+   ["δυνάμει" "simba"]
+   ["τοῦ" "[art.]"]
+   ["κυρίου" "Ishe"]
+   ["ἡμῶν" "wedu"]
+   ["Ἰησοῦ," "Jesu"]],
+  5
+  [["παραδοῦναι" "kumupasa"]
+   ["τὸν" "[art.]"]
+   ["τοιοῦτον" "wakadaro"]
+   ["τῷ" "[art.]"]
+   ["σατανᾷ" "Satani"]
+   ["εἰς" "kuitira"]
+   ["ὄλεθρον" "kuparadzwa"]
+   ["τῆς" "[art.]"]
+   ["σαρκός," "nyama"]
+   ["ἵνα" "kuti"]
+   ["τὸ" "[art.]"]
+   ["πνεῦμα" "mweya"]
+   ["σωθῇ" "apone"]
+   ["ἐν" "mu"]
+   ["τῇ" "[art.]"]
+   ["ἡμέρᾳ" "zuva"]
+   ["τοῦ" "[art.]"]
+   ["κυρίου" "Ishe"]
+   ["Ἰησοῦ." "Jesu"]],
+  6
+  [["Οὐ" "kwete"]
+   ["καλὸν" "zvakanaka"]
+   ["τὸ" "[art.]"]
+   ["καύχημα" "kuzvikudza"]
+   ["ὑμῶν." "penyu"]
+   ["οὐκ" "kwete"]
+   ["οἴδατε" "moziva"]
+   ["ὅτι" "kuti"]
+   ["μικρὰ" "shoma"]
+   ["ζύμη" "yesta"]
+   ["ὅλον" "yose"]
+   ["τὸ" "[art.]"]
+   ["φύραμα" "dovo"]
+   ["ζυμοῖ;" "rinofuta"]],
+  7
+  [["ἐκκαθάρατε" "bvisai"]
+   ["τὴν" "[art.]"]
+   ["παλαιὰν" "yakare"]
+   ["ζύμην," "yesta"]
+   ["ἵνα" "kuti"]
+   ["ἦτε" "muve"]
+   ["νέον" "itsha"]
+   ["φύραμα," "dovo"]
+   ["καθώς" "sokuda"]
+   ["ἐστε" "muri"]
+   ["ἄζυμοι·" "musina yesta"]
+   ["καὶ" "nokuti"]
+   ["γὰρ" "[art.]"]
+   ["τὸ" "Pasika"]
+   ["πάσχα" "wedu"]
+   ["ἡμῶν" "akapiswa"]
+   ["ἐτύθη" "Kristu"]
+   ["Χριστός·" "[art.]"]],
+  8
+  [["ὥστε" "naizvozvo"]
+   ["ἑορτάζωμεν," "tigare tichipembera"]
+   ["μὴ" "tisinga"]
+   ["ἐν" "mu"]
+   ["ζύμῃ" "yesta"]
+   ["παλαιᾷ" "yakare"]
+   ["μηδὲ" "kana"]
+   ["ἐν" "mu"]
+   ["ζύμῃ" "yesta"]
+   ["κακίας" "yeuoshi"]
+   ["καὶ" "uye"]
+   ["πονηρίας," "wehuori"]
+   ["ἀλλ'" "asi"]
+   ["ἐν" "mu"]
+   ["ἀζύμοις" "zvisina yesta"]
+   ["εἰλικρινίας" "zveutsvene"]
+   ["καὶ" "ne"]
+   ["ἀληθείας." "echokwadi"]],
+  9
+  [["Ἔγραψα" "ndakanyora"]
+   ["ὑμῖν" "kwamuri"]
+   ["ἐν" "mu"]
+   ["τῇ" "[art.]"]
+   ["ἐπιστολῇ" "tsamba"]
+   ["μὴ" "kwete"]
+   ["συναναμίγνυσθαι" "kusangana navo"]
+   ["πόρνοις," "vachipa kanhu hunhu"]],
+  10
+  [["οὐ" "kwete"]
+   ["πάντως" "zvachose"]
+   ["τοῖς" "[art.]"]
+   ["πόρνοις" "vachipa kanhu hunhu"]
+   ["τοῦ" "[art.]"]
+   ["κόσμου" "nyika"]
+   ["τούτου" "iyi"]
+   ["ἢ" "kana"]
+   ["τοῖς" "[art.]"]
+   ["πλεονέκταις" "vanyoreri"]
+   ["καὶ" "ne"]
+   ["ἅρπαξιν" "vakambopamba"]
+   ["ἢ" "kana"]
+   ["εἰδωλολάτραις," "vanamata mifananidzo"]
+   ["ἐπεὶ" "nokuti"]
+   ["ὠφείλετε" "maiwisungwa"]
+   ["ἄρα" "saka"]
+   ["ἐκ" "kubva"]
+   ["τοῦ" "[art.]"]
+   ["κόσμου" "nyika"]
+   ["ἐξελθεῖν." "kubuda"]],
+  11
+  [["νυνὶ" "izvozvi"]
+   ["δὲ" "asi"]
+   ["ἔγραψα" "ndakanyora"]
+   ["ὑμῖν" "kwamuri"]
+   ["μὴ" "kwete"]
+   ["συναναμίγνυσθαι" "kusangana navo"]
+   ["ἐάν" "kana"]
+   ["τις" "mumwe"]
+   ["ἀδελφὸς" "mukoma"]
+   ["ὀνομαζόμενος" "anodanwa"]
+   ["ᾖ" "ari"]
+   ["πόρνος" "mupombwe"]
+   ["ἢ" "kana"]
+   ["πλεονέκτης" "mukurumbira weupfumi"]
+   ["ἢ" "kana"]
+   ["εἰδωλολάτρης" "mupemberi mifananidzo"]
+   ["ἢ" "kana"]
+   ["λοίδορος" "mutuka"]
+   ["ἢ" "kana"]
+   ["μέθυσος" "dakwa"]
+   ["ἢ" "kana"]
+   ["ἅρπαξ," "mbava"]
+   ["τῷ" "[art.]"]
+   ["τοιούτῳ" "wadaro"]
+   ["μηδὲ" "asi kwete"]
+   ["συνεσθίειν." "kudya navo"]],
+  12
+  [["τί" "chii"]
+   ["γάρ" "nokuti"]
+   ["μοι" "kwandiri"]
+   ["τοὺς" "[art.]"]
+   ["ἔξω" "kunze"]
+   ["κρίνειν;" "kutonga"]
+   ["οὐχὶ" "here"]
+   ["τοὺς" "[art.]"]
+   ["ἔσω" "mukati"]
+   ["ὑμεῖς" "imimi"]
+   ["κρίνετε;" "munotonga"]],
+  13
+  [["τοὺς" "[art.]"]
+   ["δὲ" "asi"]
+   ["ἔξω" "kunze"]
+   ["ὁ" "[art.]"]
+   ["θεὸς" "Mwari"]
+   ["κρινεῖ." "achatonga"]
+   ["ἐξάρατε" "bvisai"]
+   ["τὸν" "[art.]"]
+   ["πονηρὸν" "woipa"]
+   ["ἐξ" "kubva"]
+   ["ὑμῶν" "kubva muri"]
+   ["αὐτῶν." "pachavo"]]}}

@@ -1,0 +1,232 @@
+{:lang :sn,
+ :book :1-timothy,
+ :chapter 2,
+ :source
+ "Tischendorf 8th ed. (1869), MorphGNT word-per-line transcription v1.4 — one gloss per token",
+ :model "glm-5.3",
+ :runs
+ {"2026-10-10T18:48:31.672440508Z"
+  {:model "glm-5.3",
+   :prompt-version "2026-10-10.8",
+   :validator-version "2026-10-10.5",
+   :source-fingerprint
+   "3d70a8c47edb2c147795b1d76a8f85d1fbc420981670f5c3f7916386859e540a"}},
+ :receipts
+ {1 "2026-10-10T18:48:31.672440508Z",
+  2 "2026-10-10T18:48:31.672440508Z",
+  3 "2026-10-10T18:48:31.672440508Z",
+  4 "2026-10-10T18:48:31.672440508Z",
+  5 "2026-10-10T18:48:31.672440508Z",
+  6 "2026-10-10T18:48:31.672440508Z",
+  7 "2026-10-10T18:48:31.672440508Z",
+  8 "2026-10-10T18:48:31.672440508Z",
+  9 "2026-10-10T18:48:31.672440508Z",
+  10 "2026-10-10T18:48:31.672440508Z",
+  11 "2026-10-10T18:48:31.672440508Z",
+  12 "2026-10-10T18:48:31.672440508Z",
+  13 "2026-10-10T18:48:31.672440508Z",
+  14 "2026-10-10T18:48:31.672440508Z",
+  15 "2026-10-10T18:48:31.672440508Z"},
+ :state :generated,
+ :verses
+ {1
+  [["Παρακαλῶ" "ndinokumbira"]
+   ["οὖν" "naizvozvo"]
+   ["πρῶτον" "nokutanga"]
+   ["πάντων" "dzose"]
+   ["ποιεῖσθαι" "kuita"]
+   ["δεήσεις," "zvikumbiro"]
+   ["προσευχάς," "minamato"]
+   ["ἐντεύξεις," "zvikumbiro"]
+   ["εὐχαριστίας," "matendiro"]
+   ["ὑπὲρ" "pamusoro"]
+   ["πάντων" "avanhu vose"]
+   ["ἀνθρώπων," "vanhu"]],
+  2
+  [["ὑπὲρ" "pamusoro"]
+   ["βασιλέων" "vemadzimambo"]
+   ["καὶ" "ne"]
+   ["πάντων" "avanhu vose"]
+   ["τῶν" "[art.]"]
+   ["ἐν" "muhumboo"]
+   ["ὑπεροχῇ" "hupamberi"]
+   ["ὄντων," "vacho"]
+   ["ἵνα" "kuti"]
+   ["ἤρεμον" "runyararo"]
+   ["καὶ" "ne"]
+   ["ἡσύχιον" "kugadzikana"]
+   ["βίον" "hupenyu"]
+   ["διάγωμεν" "tirarama"]
+   ["ἐν" "mu"]
+   ["πάσῃ" "yose"]
+   ["εὐσεβείᾳ" "kunamata kwakatendeka"]
+   ["καὶ" "ne"]
+   ["σεμνότητι." "rukudzo"]],
+  3
+  [["τοῦτο" "izvi"]
+   ["καλὸν" "zvakanaka"]
+   ["καὶ" "uye"]
+   ["ἀπόδεκτον" "zvinogamuchirwa"]
+   ["ἐνώπιον" "pachiso"]
+   ["τοῦ" "[art.]"]
+   ["σωτῆρος" "Muponesi"]
+   ["ἡμῶν" "wedu"]
+   ["θεοῦ," "Mwari"]],
+  4
+  [["ὃς" "anoda"]
+   ["πάντας" "vanhu vose"]
+   ["ἀνθρώπους" "vanhu"]
+   ["θέλει" "anoda"]
+   ["σωθῆναι" "kuponeswa"]
+   ["καὶ" "uye"]
+   ["εἰς" "kuziva"]
+   ["ἐπίγνωσιν" "chokwadi"]
+   ["ἀληθείας" "chechokwadi"]
+   ["ἐλθεῖν." "kusvika"]],
+  5
+  [["εἷς" "mumwe"]
+   ["γὰρ" "nokuti"]
+   ["θεός," "Mwari"]
+   ["εἷς" "mumwe"]
+   ["καὶ" "uye"]
+   ["μεσίτης" "murevereri"]
+   ["θεοῦ" "waMwari"]
+   ["καὶ" "ne"]
+   ["ἀνθρώπων," "vanhu"]
+   ["ἄνθρωπος" "munhu"]
+   ["Χριστὸς" "Kristu"]
+   ["Ἰησοῦς," "Jesu"]],
+  6
+  [["ὁ" "[art.]"]
+   ["δοὺς" "akapa"]
+   ["ἑαυτὸν" "pachake"]
+   ["ἀντίλυτρον" "chiripo chemuripo"]
+   ["ὑπὲρ" "pamusoro"]
+   ["πάντων," "avanhu vose"]
+   ["τὸ" "[art.]"]
+   ["μαρτύριον" "mabhayiro"]
+   ["καιροῖς" "nguva"]
+   ["ἰδίοις·" "dzake pachake"]],
+  7
+  [["εἰς" "kuitira"]
+   ["ὃ" "izvi"]
+   ["ἐτέθην" "ndakaiswa"]
+   ["ἐγὼ" "ini"]
+   ["κῆρυξ" "mushumiri weshoko"]
+   ["καὶ" "uye"]
+   ["ἀπόστολος" "mutumwa"]
+   ["ἀλήθειαν" "chokwadi"]
+   ["λέγω," "ndinotaura"]
+   ["οὐ" "ha"]
+   ["ψεύδομαι" "nyepi"]
+   ["διδάσκαλος" "mudzidzisi"]
+   ["ἐθνῶν" "wenharaunda"]
+   ["ἐν" "mu"]
+   ["πίστει" "rutendo"]
+   ["καὶ" "ne"]
+   ["ἀληθείᾳ." "chokwadi"]],
+  8
+  [["Βούλομαι" "Ndinoda"]
+   ["οὖν" "naizvozvo"]
+   ["προσεύχεσθαι" "kunamata"]
+   ["τοὺς" "[art.]"]
+   ["ἄνδρας" "varume"]
+   ["ἐν" "mu"]
+   ["παντὶ" "nzvimbo"]
+   ["τόπῳ," "dzose"]
+   ["ἐπαίροντας" "vachisimudza"]
+   ["ὁσίους" "matsvviki"]
+   ["χεῖρας" "maoko"]
+   ["χωρὶς" "kusina"]
+   ["ὀργῆς" "hasha"]
+   ["καὶ" "uye"]
+   ["διαλογισμοῦ·" "kufungafunga"]],
+  9
+  [["ὡσαύτως" "saizvozvo"]
+   ["καὶ" "uye"]
+   ["γυναῖκας" "vakadzi"]
+   ["ἐν" "mu"]
+   ["καταστολῇ" "pfekero"]
+   ["κοσμίῳ" "yakanaka"]
+   ["μετὰ" "ne"]
+   ["αἰδοῦς" "nyadzo"]
+   ["καὶ" "ne"]
+   ["σωφροσύνης" "chenjerero"]
+   ["κοσμεῖν" "kwekurongedza"]
+   ["ἑαυτάς," "pachavo"]
+   ["μὴ" "kwete"]
+   ["ἐν" "ne"]
+   ["πλέγμασιν" "mabhanana"]
+   ["καὶ" "ne"]
+   ["χρυσῷ" "ndarama"]
+   ["ἢ" "kana"]
+   ["μαργαρίταις" "maruware"]
+   ["ἢ" "kana"]
+   ["ἱματισμῷ" "hembe"]
+   ["πολυτελεῖ," "yehukuru"]],
+  10
+  [["ἀλλ'" "asi"]
+   ["ὃ" "izvi"]
+   ["πρέπει" "zvinodikanwa"]
+   ["γυναιξὶν" "vakadzi"]
+   ["ἐπαγγελλομέναις" "vachitsaura"]
+   ["θεοσέβειαν," "kunamata Mwari"]
+   ["δι'" "nekubuda"]
+   ["ἔργων" "mabasa"]
+   ["ἀγαθῶν." "akanaka"]],
+  11
+  [["Γυνὴ" "Mukadzi"]
+   ["ἐν" "mu"]
+   ["ἡσυχίᾳ" "kugadzikana"]
+   ["μανθανέτω" "adzidze"]
+   ["ἐν" "mu"]
+   ["πάσῃ" "yose"]
+   ["ὑποταγῇ·" "kuteerera"]],
+  12
+  [["διδάσκειν" "kudzidzisa"]
+   ["δὲ" "asi"]
+   ["γυναικὶ" "mukadzi"]
+   ["οὐκ" "kwete"]
+   ["ἐπιτρέπω," "ndinovimbisa"]
+   ["οὐδὲ" "asiwo"]
+   ["αὐθεντεῖν" "kutonga"]
+   ["ἀνδρός," "womurume"]
+   ["ἀλλ'" "asi"]
+   ["εἶναι" "kuve"]
+   ["ἐν" "muna"]
+   ["ἡσυχίᾳ." "nyarariro"]],
+  13
+  [["Ἀδὰμ" "Adhamu"]
+   ["γὰρ" "nokuti"]
+   ["πρῶτος" "okutanga"]
+   ["ἐπλάσθη," "akaumbwa"]
+   ["εἶτα" "zvino"]
+   ["Εὔα·" "Eva"]],
+  14
+  [["καὶ" "uye"]
+   ["Ἀδὰμ" "Adhamu"]
+   ["οὐκ" "haana"]
+   ["ἠπατήθη," "kunyengedzwa"]
+   ["ἡ" "[art.]"]
+   ["δὲ" "asi"]
+   ["γυνὴ" "mukadzi"]
+   ["ἐξαπατηθεῖσα" "anyengedzwa"]
+   ["ἐν" "mukuita"]
+   ["παραβάσει" "kupfuura mutemo"]
+   ["γέγονεν," "zvave"]],
+  15
+  [["σωθήσεται" "achaponeswa"]
+   ["δὲ" "asi"]
+   ["διὰ" "nekuberekwa"]
+   ["τῆς" "[art.]"]
+   ["τεκνογονίας," "kwemwana"]
+   ["ἐὰν" "kana"]
+   ["μείνωσιν" "vasagara"]
+   ["ἐν" "muna"]
+   ["πίστει" "rutendo"]
+   ["καὶ" "ne"]
+   ["ἀγάπῃ" "rudo"]
+   ["καὶ" "ne"]
+   ["ἁγιασμῷ" "utsvene"]
+   ["μετὰ" "nezve"]
+   ["σωφροσύνης." "unzwisisa pachete"]]}}
